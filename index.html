@@ -116,6 +116,7 @@
 
   section.cat{border-top:1px solid var(--line);}
   #gtm{scroll-margin-top:64px;}
+  @media(min-width:621px){#gtm .grid{grid-template-columns:repeat(2,1fr);}}
 
   /* ---------- GRID / CARDS ---------- */
   .grid{
@@ -210,7 +211,7 @@
     </div>
     <div class="ledger mono">
       <div><div class="num">21</div><div class="lbl">archived work samples</div></div>
-      <div><div class="num">3</div><div class="lbl">recent project summaries</div></div>
+      <div><div class="num">4</div><div class="lbl">recent work examples</div></div>
       <div><div class="num">2</div><div class="lbl">eras — AI/automation &amp; IBM Watson</div></div>
     </div>
   </div>
@@ -236,6 +237,14 @@
         <div class="card-top"><span class="badge PILOT">PILOT</span></div>
         <h3>AI-assisted sales briefs</h3>
         <p>Piloted a workflow that drafts sales briefs from buyer conversations. Added a check to catch missed buyer priorities and keep claims tied to the source.</p>
+      </article>
+      <article class="card in">
+        <div class="card-top"><span class="badge VIDEO">VIDEO</span></div>
+        <h3>AI-assisted video production</h3>
+        <p>Produced this sample using a custom video-generation harness I built with Claude.</p>
+        <div class="card-foot">
+          <a class="open" href="https://youtube.com/shorts/YQlp_A_cshU" target="_blank" rel="noopener noreferrer">Watch the YouTube Short ↗</a>
+        </div>
       </article>
     </div>
   </div>
